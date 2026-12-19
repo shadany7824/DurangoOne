@@ -22,7 +22,7 @@ test
     <img src="https://github.com/WinDurango/WinDurango/blob/main/assets/logo/128.png" alt="Logo" width="80" height="80">
   </a>
 
-<h3 align="center">WinDurango</h3>
+<h3 align="center">DurangoOne</h3>
   <p align="center">
     DurangoOne is an Xbox One Translation Layer which allows you to play various ERA based Games on Windows via UWP.
     <br />
