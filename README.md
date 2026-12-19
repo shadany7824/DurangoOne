@@ -18,17 +18,17 @@ test
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/WinDurango/WinDurango">
+  <a href="https://github.com/shadany7824/DurangoOne">
     <img src="https://github.com/WinDurango/WinDurango/blob/main/assets/logo/128.png" alt="Logo" width="80" height="80">
   </a>
 
 <h3 align="center">WinDurango</h3>
   <p align="center">
-    WinDurango is an Xbox One Translation Layer which allows you to play various ERA based Games on Windows via UWP.
+    DurangoOne is an Xbox One Translation Layer which allows you to play various ERA based Games on Windows via UWP.
     <br />
-    <a href="https://github.com/WinDurango/WinDurango/issues">Report Bug</a>
+    <a href="https://github.com/shadany7824/DurangoOne/issues">Report Bug</a>
     &middot;
-    <a href="https://github.com/WinDurango/WinDurango/issues">Request Feature</a>
+    <a href="https://github.com/shadany7824/DurangoOne/issues">Request Feature</a>
   </p>
 </div>
 
@@ -67,7 +67,7 @@ test
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-WinDurango is an Xbox One Translation Layer which allows you to play various ERA based Games on Windows via UWP. Currently, WinDurango has implemented most of the essential Xbox WinRT interfaces, KernelX and D3D11.X. Kinect support is completely experimental and hasn't been tested, expect issues.
+DurangoOne is an Xbox One Translation Layer which allows you to play various ERA based Games on Windows via UWP. Currently, WinDurango has implemented most of the essential Xbox WinRT interfaces, KernelX and D3D11.X. Kinect support is completely experimental and hasn't been tested, expect issues.
 
 
 
